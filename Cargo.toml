@@ -1,0 +1,17 @@
+[package]
+name = "dolfin-ir"
+version = "0.1.0"
+edition = "2024"
+description = "Dolfin IR data types shared by the Dolfin compiler and its runtimes (serde only, wasm-safe)"
+license = "MIT"
+keywords = ["semantic-web", "ontology", "dolfin", "knowledge-graph", "language"]
+categories = ["compilers", "parsing"]
+homepage = "https://www.dolfin.fr"
+repository = "https://github.com/dolfin-team/dolfin-ir"
+readme = "README.md"
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = { version = "1" }
+# Absolute-IRI gate of `iri` (pure Rust, wasm-safe).
+oxiri = "0.2"
